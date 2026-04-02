@@ -1,0 +1,17 @@
+.test{
+    background-color: aquamarine;
+    color:black;
+}
+.lab{
+    background-color: aqua;
+    color: black;
+}
+.book{
+    width: 100%;
+    padding: 30;
+    border-radius: 1;
+    text-align: left;
+    background: #6e0505 ;
+    color: aliceblue;
+    word-spacing: 40px;
+}
